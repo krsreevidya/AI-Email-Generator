@@ -188,11 +188,11 @@ http://localhost:8000
 
 
 ## 👩‍💻 Developed By
-**Golconda Greeshma**
+**Kesani Renu Sreevidya**
 B.E. Computer Science Engineering
 Neil Gogte Institute of Technology (2023–27)
 
-GitHub: https://github.com/ggreeshma-lab
+GitHub: https://github.com/krsreevidya
 
 
 ## 📄 License
