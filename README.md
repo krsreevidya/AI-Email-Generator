@@ -68,7 +68,7 @@ Make sure you have these installed:
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/ggreeshma-lab/ai-email-generator.git
+git clone https://github.com/krsreevidya/AI-Email-Generator.git
 cd ai-email-generator
 ```
 
